@@ -48,22 +48,25 @@ We have partnered with US subcontractors on **300+ drywall projects** across **C
 
 Explore our portfolio to see examples of our work and proven success in action:
 
-[Google Drive – Project Portfolio](https://drive.google.com/drive/folders/1ZqJugSjIrXdr8paJAosl8CRL1y17Q2FK?usp=drive_link)
+[BMS – Projects' Portfolio - Drywall](https://drive.google.com/drive/folders/1ZqJugSjIrXdr8paJAosl8CRL1y17Q2FK?usp=drive_link)
 
 ---
 
-## Next Steps  
-We’d welcome the opportunity to **schedule a brief call** to discuss:  
-- How our tailored services can enhance your estimating process.  
-- Specific challenges you’re facing in drywall estimation.  
-- Ways we can directly contribute to your company’s success. 
+**Let’s Talk**
 
-**Email**: [blueprintmetricsservices@gmail.com](mailto:blueprintmetricsservices@gmail.com)
+We’d love to learn more about your estimating needs and explore how our remote services can streamline your process, boost productivity, and increase your bid success rate.
 
-Let’s build smarter — together.
+**Email**: [info@blueprintmetricsservices.com](mailto:info@blueprintmetricsservices.com)
+
+Blueprint Metrics Services LLC
+
+A Smarter Approach to Construction Estimation
+
+**Web**: [https://blueprintmetricsservices.com/](https://blueprintmetricsservices.com/)
+
+![BMS Logo](https://github.com/user-attachments/assets/49a377e9-2c8f-46d5-818f-8393d6ee1a52)
+
 
 ---
 
-**Sincerely,**  
-
-*Team Blueprint Metrics Services*  
+**Blueprint Metrics Services**
